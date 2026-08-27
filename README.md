@@ -1,5 +1,3 @@
-# Machine-Learning-Peak-Pressure-Prediction
-Machine learning regression project using Python to predict BLEVE peak pressure with Random Forest, SVR, XGBoost, and neural networks.
 # Machine Learning Peak Pressure Prediction
 
 This project explores machine learning approaches for predicting peak pressure in BLEVE (Boiling Liquid Expanding Vapour Explosion) scenarios using a structured dataset.
